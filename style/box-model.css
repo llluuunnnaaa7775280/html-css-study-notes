@@ -1,0 +1,69 @@
+html {
+  scroll-behavior: smooth;
+}
+img {
+  width: 200px;
+  padding: 10px;
+  background-color: pink;
+
+  /* 一次對四個邊框作用 */
+  border: 10px solid red;
+  /* 對單一邊框作用 */
+  /* border-top:5px solid red;
+    border-right: 10px solid blue;
+    border-left: 15px solid green;
+    border-bottom: 20px solid pink; */
+
+  margin: 10px;
+}
+
+.box-sizing {
+  box-sizing: border-box;
+}
+
+.center-auto{
+    margin: 50px auto;
+}
+
+.block {
+    /* 針對區塊容器 */
+  width: 100px;
+  height: 100px;
+  padding: 10px;
+  background-color: pink;
+  border: 5px solid red;
+  /* margin: 10px; */
+}
+
+.center{
+    text-align: center;
+}
+
+.line {
+  width: 100px;
+  height: 100px;
+  padding: 10px;
+  background-color: pink;
+  border: 5px solid red;
+  margin: 10px;
+}
+
+.circle {
+  width: 200px;
+  height: 200px;
+  border: 2px solid;
+  margin: 10px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 200px;
+}
+
+.circle1 {
+  width: 400px;
+  height: 50px;
+  border: 2px solid;
+  margin: 10px;
+  border-radius: 30px;
+  text-align: right;
+  line-height: 50px;
+}

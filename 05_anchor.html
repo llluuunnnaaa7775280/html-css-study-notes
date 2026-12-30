@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-hant-TW">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>05 超連結元素</title>
+</head>
+
+<body>
+  <h1>超連結元素</h1>
+  <h2>外部連結</h2>
+  <a href="https://www.google.com">Google</a>
+  <br />
+  <a href="https://www.google.com" target="_blank">Google(開新分頁)</a>
+
+  <hr />
+  <h2>網站內部連結</h2>
+  <a href="./01_html-skeleton.html">01_html-skeleton</a>
+  <a href="./02_text.html">02_text</a>
+  <a href="./03_image.html">03_image</a>
+  <a href="./04_list.html">04_list</a>
+  <a href="./05_anchor.html">05_anchor</a>
+
+  <hr />
+  <h2>超連結 + 清單</h2>
+  <ul>
+    <!-- 方式一:li > a > 文字 -->
+    <li>
+      <a href="https://www.google.com.tw/" style="background-color: lightblue">範例網站</a>
+    </li>
+    <!-- 方式二:a > li > 文字 -->
+    <a href="https://www.google.com.tw/" style="background-color: lightblue">
+      <li style="background-color: inherit;">範例網站</li>
+    </a>
+  </ul>
+  <hr />
+  <h2>單一網站內部連結(錨點)</h2>
+  <a href="#target1">錨點一</a>
+  <a href="#target2">錨點二</a>
+  <a href="#target3">錨點三</a>
+  <hr />
+  <p id="target1">指定目標1</p>
+  <div style="background-color: lightblue; height: 10vh"></div>
+  <p id="target2">指定目標2</p>
+  <div style="background-color: salmon; height: 10vh"></div>
+  <p id="target3">指定目標3</p>
+  <div style="background-color: lightpink; height: 10vh"></div>
+
+  <hr />
+  <h2>電話</h2>
+  <a href="tel:0212345678">總機</a>
+
+  <hr />
+  <h2>電子郵件</h2>
+  <a href="mailto:example@gmail.com">聯絡我</a>
+  <a href="mailto:example@gmail.com?subject=同學姓名&body=姓名:%0a座號">聯絡我(預設主旨&預設內容)</a>
+
+
+  <hr />
+  <h2>檔案檢視/下載</h2>
+  <a href="./網頁設計入門-0819.pdf" target="_blank">檢視檔案</a>
+  <a href="./網頁設計入門-0819.pdf" download>檔案下載(講義)</a>
+  <a href="./VSCodeUserSetup-x64-1.135.0.exe" download>檔案下載(EXE)</a>
+
+
+</body>
+
+</html>

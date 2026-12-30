@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.box{
+    border: 2px solid black;
+    list-style-type: none;
+    /* display: inline-flex; */
+    display: flex;
+    /* 預設flex-direction: row; */
+    justify-content: center;
+    /* height: 50px; */
+    align-items: center;
+}
+
+.pink{
+    background-color: pink;
+    height: 50px;
+    line-height: 50px;
+}

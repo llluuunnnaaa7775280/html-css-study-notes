@@ -1,0 +1,49 @@
+/* 引入伺服器字型 */
+@font-face {
+    font-family: Cursive_Script;
+    src: url(../fonts/Cursive_Script.ttf);
+}
+
+.text1 {
+    font-family: "標楷體";
+}
+
+.text2 {
+    font-family: "新細明體";
+}
+
+.text3 {
+    font-family: Cursive_Script;
+}
+
+.fz20 {
+    font-size: 20px;
+}
+
+.font-notosanstc {
+    font-family: "Noto Sans TC";
+}
+
+.font-playwrite {
+    font-family: Playwrite BR Guides;
+}
+
+.italic {
+    font-style: oblique;
+}
+
+.text-decoration {
+    text-decoration: overline pink dashed;
+}
+
+.none {
+    text-decoration: none;
+}
+
+.lh15 {
+    line-height: 1.5;
+}
+
+.ta-justify {
+    text-align: justify;
+}

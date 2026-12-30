@@ -1,0 +1,31 @@
+# 課程講義與安裝檔（不納入版控）
+網頁設計入門-0819.pdf
+VSCodeUserSetup-x64-1.135.0.exe
+
+# 老師提供的獨立 Git 儲存庫
+git/
+
+# 舊版課堂／網路下載圖片素材（改以 generated_images/ 替代）
+images/
+
+# 含外部新聞全文與圖片連結的練習檔
+news.html
+news-1.html
+style/news.css
+
+# 個人綜合練習筆記（本機保留）
+practice.html
+style/practice.css
+
+# 重複圖示資料夾（根目錄已有 favicon.ico）
+green_leaf_ico/
+
+# 系統快取與暫存壓縮檔
+Thumbs.db
+desktop.ini
+favicon_io.zip
+
+# 大型自訂字型檔（本機保留，避免 repo 過大與授權疑慮）
+fonts/*.ttf
+fonts/*.otf
+

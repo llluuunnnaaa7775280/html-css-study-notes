@@ -1,0 +1,16 @@
+.ul1{
+    list-style-type: circle;
+}
+
+.picture{
+    list-style-type: none;
+    list-style-image: url(../generated_images/10_black_right_arrow_small.png);
+}
+
+.ul2{
+    list-style-type: none;
+}
+
+.ul2>li::before {
+    content:"➢ ";
+}

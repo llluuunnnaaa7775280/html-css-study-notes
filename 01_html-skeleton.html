@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-hant-TW">
+  <head>
+    <!-- 編碼設定 -->
+    <meta charset="UTF-8" />
+    <!-- 關閉Google預設翻譯 -->
+    <!-- <meta name="google" content="notranslate" /> -->
+
+    <!-- 網頁自動重新整理 -->
+    <!-- <meta http-equiv="refresh"
+    content="3" /> -->
+    <!-- 網頁自動跳轉 -->
+    <!-- <meta http-equiv="refresh"
+    content="3; https://www.google.com.tw" /> -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>01 HTML文件結構練習</title>
+
+    <style>
+      /* .dev{
+        text-align: center;
+      } */
+      .a {
+        text-align: center;
+      }
+
+      .box {
+        color: red;
+      }
+      .box>p{
+        color:green;
+      }
+      .box p{
+        color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>HTML 文件結構練習</h1>
+    <h2 title="引擎" style="color: red;">google</h2>
+    <div class="dev">
+      <a href="./generated_images/09_curved_red_arrow.png" class="a">a</a>
+    </div>
+
+    <section class="box">
+      A
+      <p>B</p>
+      <div>
+        C
+        <p>D</p>
+      </div>
+    </section>
+  </body>
+</html>
